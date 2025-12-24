@@ -26,7 +26,7 @@ public class FirstLastOccuranceSpecificLetter {
 
 		}
 		
-		System.out.println(" ");
+		// System.out.println(" ");
 		
 		System.out.print("Print the array "+arr.size());
 
